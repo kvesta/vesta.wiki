@@ -1,0 +1,3 @@
+- `/var/log`: [https://blog.aquasec.com/kubernetes-security-pod-escape-log-mounts](https://blog.aquasec.com/kubernetes-security-pod-escape-log-mounts)
+- `/proc`, `/sys`: [https://0xn3va.gitbook.io/cheat-sheets/container/escaping/sensitive-mounts](https://0xn3va.gitbook.io/cheat-sheets/container/escaping/sensitive-mounts)
+- `/proc/1`, `/root`: [https://materials.rangeforce.com/tutorial/2020/06/25/Escaping-Docker-Privileged-Containers/](https://materials.rangeforce.com/tutorial/2020/06/25/Escaping-Docker-Privileged-Containers/)
