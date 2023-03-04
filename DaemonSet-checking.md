@@ -1,0 +1,2 @@
+- k0otkit: [https://github.com/Metarget/k0otkit](https://github.com/Metarget/k0otkit)
+- Daemonset backdoor: [https://github.com/cdk-team/CDK/blob/3c6b0c1648b25b98067dd308eebcb2a3afb9e95e/pkg/exploit/k8s_backdoor_daemonset.go](https://github.com/cdk-team/CDK/blob/3c6b0c1648b25b98067dd308eebcb2a3afb9e95e/pkg/exploit/k8s_backdoor_daemonset.go)
