@@ -1,0 +1,6 @@
+- `sidecar.istio.io/proxyImage`, `sidecar.istio.io/userVolumeMount`: 
+  - [https://istio.io/latest/news/security/istio-security-2022-002/](https://istio.io/latest/news/security/istio-security-2022-002/)
+  -  [https://mp.weixin.qq.com/s/Y4F72s0JSyvjLBN3iNyUZg](https://mp.weixin.qq.com/s/Y4F72s0JSyvjLBN3iNyUZg)
+- `security.alpha.kubernetes.io/sysctls`: 
+  - [https://access.redhat.com/documentation/en-us/openshift_container_platform/3.3/html/cluster_administration/admin-guide-sysctls](https://access.redhat.com/documentation/en-us/openshift_container_platform/3.3/html/cluster_administration/admin-guide-sysctls)
+  - [https://kubernetes.io/docs/tasks/administer-cluster/sysctl-cluster/](https://kubernetes.io/docs/tasks/administer-cluster/sysctl-cluster/)
