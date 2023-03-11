@@ -1,2 +1,5 @@
-- k0otkit: [https://github.com/Metarget/k0otkit](https://github.com/Metarget/k0otkit)
-- Daemonset backdoor: [https://github.com/cdk-team/CDK/blob/3c6b0c1648b25b98067dd308eebcb2a3afb9e95e/pkg/exploit/k8s_backdoor_daemonset.go](https://github.com/cdk-team/CDK/blob/3c6b0c1648b25b98067dd308eebcb2a3afb9e95e/pkg/exploit/k8s_backdoor_daemonset.go)
+- k0otkit: 
+  - [https://github.com/Metarget/k0otkit](https://github.com/Metarget/k0otkit)
+  - [https://mp.weixin.qq.com/s/H48WNRRtlJil9uLt-O9asw](https://mp.weixin.qq.com/s/H48WNRRtlJil9uLt-O9asw)
+- Daemonset backdoor: 
+  - [https://github.com/cdk-team/CDK/blob/3c6b0c1648b25b98067dd308eebcb2a3afb9e95e/pkg/exploit/k8s_backdoor_daemonset.go](https://github.com/cdk-team/CDK/blob/3c6b0c1648b25b98067dd308eebcb2a3afb9e95e/pkg/exploit/k8s_backdoor_daemonset.go)
