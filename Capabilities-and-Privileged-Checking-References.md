@@ -15,3 +15,4 @@
   - [https://snyk.io/blog/kubernetes-securitycontext-linux-capabilities/](https://snyk.io/blog/kubernetes-securitycontext-linux-capabilities/)
 - `CAP_MKNOD`:
   - [https://labs.withsecure.com/publications/abusing-the-access-to-mount-namespaces-through-procpidroot](https://labs.withsecure.com/publications/abusing-the-access-to-mount-namespaces-through-procpidroot)
+  - [https://i.blackhat.com/USA-20/Thursday/us-20-Avrahami-Escaping-Virtualized-Containers.pdf](https://i.blackhat.com/USA-20/Thursday/us-20-Avrahami-Escaping-Virtualized-Containers.pdf)
