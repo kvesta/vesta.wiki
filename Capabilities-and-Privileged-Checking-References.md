@@ -13,3 +13,5 @@
   - [https://medium.com/@fun_cuddles/docker-breakout-exploit-analysis-a274fff0e6b3](https://medium.com/@fun_cuddles/docker-breakout-exploit-analysis-a274fff0e6b3)
 - `NET_ADMIN`: 
   - [https://snyk.io/blog/kubernetes-securitycontext-linux-capabilities/](https://snyk.io/blog/kubernetes-securitycontext-linux-capabilities/)
+- `CAP_MKNOD`:
+  - [https://labs.withsecure.com/publications/abusing-the-access-to-mount-namespaces-through-procpidroot](https://labs.withsecure.com/publications/abusing-the-access-to-mount-namespaces-through-procpidroot)
