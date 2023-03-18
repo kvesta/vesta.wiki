@@ -4,3 +4,5 @@
 - `security.alpha.kubernetes.io/sysctls`: 
   - [https://access.redhat.com/documentation/en-us/openshift_container_platform/3.3/html/cluster_administration/admin-guide-sysctls](https://access.redhat.com/documentation/en-us/openshift_container_platform/3.3/html/cluster_administration/admin-guide-sysctls)
   - [https://kubernetes.io/docs/tasks/administer-cluster/sysctl-cluster/](https://kubernetes.io/docs/tasks/administer-cluster/sysctl-cluster/)
+- `seccomp.security.alpha.kubernetes.io/allowedProfileNames`, `apparmor.security.beta.kubernetes.io/allowedProfileNames`:
+  - [https://kubernetes.io/id/docs/concepts/policy/pod-security-policy/](https://kubernetes.io/id/docs/concepts/policy/pod-security-policy/)
