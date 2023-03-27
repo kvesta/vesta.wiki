@@ -1,0 +1,4 @@
+- HackTricks Kubernetes pentesting:
+   - [https://cloud.hacktricks.xyz/pentesting-cloud/kubernetes-pentesting](https://cloud.hacktricks.xyz/pentesting-cloud/kubernetes-pentesting)
+- Trampoline Pods
+   - [https://kccnceu2022.sched.com/event/ytlb/trampoline-pods-node-to-admin-privesc-built-into-popular-k8s-platforms-yuval-avrahami-shaul-ben-hai-palo-alto-networks](https://kccnceu2022.sched.com/event/ytlb/trampoline-pods-node-to-admin-privesc-built-into-popular-k8s-platforms-yuval-avrahami-shaul-ben-hai-palo-alto-networks)
