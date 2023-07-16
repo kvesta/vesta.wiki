@@ -1,0 +1,4 @@
+- CPU, Memory:
+  - [https://www.aquasec.com/cloud-native-academy/docker-container/docker-cis-benchmark/](https://www.aquasec.com/cloud-native-academy/docker-container/docker-cis-benchmark/)
+- Ephemeral-storage:
+  - [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247514924&idx=1&sn=7a0ec3d7b7d39b01b503332a161a17bc&chksm=ce46303cf931b92a31e660f66677903e645ae677abec8b11f16d02e4860f27d8e7104c5d0645&scene=178&cur_album_id=2619635781179310081#rd](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247514924&idx=1&sn=7a0ec3d7b7d39b01b503332a161a17bc&chksm=ce46303cf931b92a31e660f66677903e645ae677abec8b11f16d02e4860f27d8e7104c5d0645&scene=178&cur_album_id=2619635781179310081#rd)
