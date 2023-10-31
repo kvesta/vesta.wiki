@@ -6,3 +6,5 @@
   - [https://kubernetes.io/docs/tasks/administer-cluster/sysctl-cluster/](https://kubernetes.io/docs/tasks/administer-cluster/sysctl-cluster/)
 - `seccomp.security.alpha.kubernetes.io/allowedProfileNames`, `apparmor.security.beta.kubernetes.io/allowedProfileNames`:
   - [https://kubernetes.io/id/docs/concepts/policy/pod-security-policy/](https://kubernetes.io/id/docs/concepts/policy/pod-security-policy/)
+- `nginx.ingress.kubernetes.io/server-snippet`:
+  - [https://github.com/kubernetes/ingress-nginx/blob/cf156c73905792c6ce1f02822fe9ffca24381d3b/docs/user-guide/nginx-configuration/annotations.md#server-snippet](https://github.com/kubernetes/ingress-nginx/blob/cf156c73905792c6ce1f02822fe9ffca24381d3b/docs/user-guide/nginx-configuration/annotations.md#server-snippet)
