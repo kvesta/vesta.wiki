@@ -10,3 +10,4 @@
   - [https://github.com/kubernetes/ingress-nginx/blob/cf156c73905792c6ce1f02822fe9ffca24381d3b/docs/user-guide/nginx-configuration/annotations.md#server-snippet](https://github.com/kubernetes/ingress-nginx/blob/cf156c73905792c6ce1f02822fe9ffca24381d3b/docs/user-guide/nginx-configuration/annotations.md#server-snippet)
 - `nginx.ingress.kubernetes.io/permanent-redirect`:
   - [https://seclists.org/oss-sec/2023/q4/183](https://seclists.org/oss-sec/2023/q4/183)
+  - [https://raesene.github.io/blog/2023/10/29/exploiting-CVE-2023-5044/](https://raesene.github.io/blog/2023/10/29/exploiting-CVE-2023-5044/)
