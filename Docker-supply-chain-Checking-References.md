@@ -1,0 +1,3 @@
+- CVE-2024-21626 | container breakouts due to internally leaked fds:
+  - [https://github.com/opencontainers/runc/security/advisories/GHSA-xr7r-f8xq-vfvv](https://github.com/opencontainers/runc/security/advisories/GHSA-xr7r-f8xq-vfvv)
+  - [https://snyk.io/blog/cve-2024-21626-runc-process-cwd-container-breakout/](https://snyk.io/blog/cve-2024-21626-runc-process-cwd-container-breakout/)
